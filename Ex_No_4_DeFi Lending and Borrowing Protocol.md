@@ -7,6 +7,8 @@ Step 1: Setup Lending and Borrowing Mechanism
 Users deposit ETH into the contract as liquidity.
 
 
+
+
 Depositors receive interest based on their deposits.
 
 
@@ -76,13 +78,18 @@ contract DeFiLending {
 # Expected Output:
 Users can deposit ETH and earn interest.
 
+<img width="956" height="569" alt="image" src="https://github.com/user-attachments/assets/2095eab2-34c8-446d-aa10-34546507e436" />
+
+<img width="958" height="570" alt="image" src="https://github.com/user-attachments/assets/1429976a-d0ad-4823-8beb-cd78b9c41788" />
+
 
 Users can borrow ETH by providing collateral.
 
+<img width="954" height="569" alt="image" src="https://github.com/user-attachments/assets/e263b1a4-9a3a-43cc-8af0-c6e47390a3f8" />
 
 If collateral < 150% of borrowed amount, liquidators can seize the collateral.
 
-
+<img width="950" height="572" alt="image" src="https://github.com/user-attachments/assets/9c82a026-0366-4def-9c58-bf9523630626" />
 
 # High-Level Overview:
 Teaches key DeFi concepts: lending, borrowing, collateral, liquidation.
@@ -94,4 +101,4 @@ Introduces risk management: overcollateralization and liquidation.
 Directly related to DeFi protocols like Aave and Compound.
 
 # RESULT : 
-
+Thus, the decentralized lending and borrowing protocol was successfully implemented. Users can deposit ETH to earn interest and borrow assets by providing sufficient collateral. The protocol also supports dynamic interest calculation and liquidation to maintain financial security.
